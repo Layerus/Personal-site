@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1e2029;
+    font-family: "JetBrains Mono", monospace;
+}
+
+.terminalText {
+    color: #4fff91;
+}
+
+.terminalText2 {
+    color: whitesmoke;
+}
+
+.terminalText3 {
+    color: #00d4d4;
+}
